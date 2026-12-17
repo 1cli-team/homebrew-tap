@@ -4,7 +4,6 @@
 class One < Formula
   desc "AI-native polyglot workspace CLI with zero-disk secrets and local dashboard"
   homepage "https://www.1cli.dev"
-  version "0.1.28"
   license "MIT"
 
   on_macos do
